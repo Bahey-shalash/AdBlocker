@@ -1,6 +1,5 @@
 #!/bin/sh
-# Build Ad Blocker.app, for Apple silicon and Intel, and a disk image of it, into a
-# folder outside iCloud (codesign fails on synced files).
+# Build Ad Blocker.app and a disk image of it into a folder outside iCloud (codesign fails on synced files).
 # Usage: ./build.sh <output folder>
 set -eu
 out="${1:?usage: ./build.sh <output folder>}"; cd "$(dirname "$0")"

@@ -51,7 +51,7 @@ For comparison, [wBlock's published table](https://github.com/0xCUB3/wBlock/blob
 
 ## Install
 
-Needs macOS 15 or later, on Apple silicon or Intel.
+Needs a Mac with Apple silicon (M1 or later) and macOS 15 or later.
 
 1. Download the `.dmg` from [Releases](https://github.com/Bahey-shalash/AdBlocker/releases/latest), open it, and drag **Ad Blocker** to **Applications**. If you are updating, quit Safari first.
 2. Open Ad Blocker. The first time, macOS says it can't check the app, because it isn't notarized by Apple. Close that message, go to **System Settings > Privacy & Security**, and click **Open Anyway**.
