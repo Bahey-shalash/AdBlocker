@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="514pt" height="218pt" viewBox="0 0 514 218" version="1.1">
+<sodipodi:namedview id="namedview" pagecolor="#ffffff" inkscape:document-units="pt" units="pt"><inkscape:page x="0" y="0" width="514" height="218" id="page1" inkscape:label="how Ad Blocker works"/></sodipodi:namedview>
+<defs><marker id="ah1" orient="auto-start-reverse" markerUnits="userSpaceOnUse" refX="0" refY="0" style="overflow:visible"><path d="M 4.400,0 L 0,-1.760 L 0,1.760 Z" style="fill:#7f7f7f;stroke:none"/></marker><marker id="ah2" orient="auto-start-reverse" markerUnits="userSpaceOnUse" refX="0" refY="0" style="overflow:visible"><path d="M 4.400,0 L 0,-1.760 L 0,1.760 Z" style="fill:#2f5597;stroke:none"/></marker><marker id="ah3" orient="auto-start-reverse" markerUnits="userSpaceOnUse" refX="0" refY="0" style="overflow:visible"><path d="M 4.400,0 L 0,-1.760 L 0,1.760 Z" style="fill:#c55a11;stroke:none"/></marker></defs>
+<g inkscape:groupmode="layer" id="layer-figure" inkscape:label="Figure">
+<g id="g1" inkscape:label="white card">
+<rect id="r2" x="0.000" y="0.000" width="514.000" height="218.000" style="fill:#ffffff;stroke:none"/>
+</g>
+<g id="g3" inkscape:label="switch">
+<g id="g4" inkscape:label="header toolbar">
+<rect id="r5" x="5.000" y="5.000" width="66.000" height="12.000" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6;stroke-dasharray:2,1.2"/>
+<text id="t6" x="38.000" y="13.864" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="38.000" y="13.864">toolbar</tspan></text>
+</g>
+<rect id="r7" x="5.000" y="32.000" width="66.000" height="181.000" rx="2" style="fill:#fbe5d6;stroke:#c55a11;stroke-width:0.8"/>
+<text id="t8" x="38.000" y="27.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:middle;text-align:center"><tspan x="38.000" y="27.000">switch</tspan></text>
+<g id="g9" inkscape:label="toolbar on">
+<rect id="r10" x="10.000" y="51.250" width="56.000" height="30.000" rx="3" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<path id="p11" d="M 19.5,62.75 L 16.5,66.25 L 19.5,69.75" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="p12" d="M 24.5,62.75 L 27.5,66.25 L 24.5,69.75" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<g id="g13" inkscape:label="koala on">
+<ellipse id="e14" cx="39.420" cy="60.790" rx="4.810" ry="4.810" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e15" cx="39.420" cy="60.790" rx="2.860" ry="2.860" style="fill:#ffd3de;stroke:none"/>
+<ellipse id="e16" cx="56.580" cy="60.790" rx="4.810" ry="4.810" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e17" cx="56.580" cy="60.790" rx="2.860" ry="2.860" style="fill:#ffd3de;stroke:none"/>
+<ellipse id="e18" cx="48.000" cy="67.290" rx="9.620" ry="9.620" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e19" cx="42.800" cy="64.950" rx="2.834" ry="2.834" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e20" cx="43.138" cy="65.054" rx="1.757" ry="1.757" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e21" cx="53.200" cy="64.950" rx="2.834" ry="2.834" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e22" cx="52.862" cy="65.054" rx="1.757" ry="1.757" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e23" cx="48.000" cy="68.590" rx="2.340" ry="3.380" style="fill:#231b3d;stroke:none"/>
+<path id="p24" d="M 45.790,73.400 C 46.674,75.064 49.326,75.064 50.210,73.400" style="fill:none;stroke:#231b3d;stroke-width:1.04;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<text id="t25" x="38.000" y="92.114" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="38.000" y="92.114">on</tspan></text>
+<text id="t26" x="38.000" y="101.077" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="38.000" y="101.077">no ads</tspan></text>
+</g>
+<g id="g27" inkscape:label="toolbar off">
+<rect id="r28" x="10.000" y="141.750" width="56.000" height="30.000" rx="3" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<path id="p29" d="M 19.5,153.25 L 16.5,156.75 L 19.5,160.25" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="p30" d="M 24.5,153.25 L 27.5,156.75 L 24.5,160.25" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<g id="g31" inkscape:label="koala off">
+<ellipse id="e32" cx="39.420" cy="151.290" rx="4.810" ry="4.810" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e33" cx="39.420" cy="151.290" rx="2.860" ry="2.860" style="fill:#ffd3de;stroke:none"/>
+<ellipse id="e34" cx="56.580" cy="151.290" rx="4.810" ry="4.810" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e35" cx="56.580" cy="151.290" rx="2.860" ry="2.860" style="fill:#ffd3de;stroke:none"/>
+<ellipse id="e36" cx="48.000" cy="157.790" rx="9.620" ry="9.620" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e37" cx="42.800" cy="155.450" rx="2.834" ry="2.834" style="fill:#ffffff;stroke:none"/>
+<path id="p38" d="M 41.496,156.754 L 44.104,154.146 M 41.496,154.146 L 44.104,156.754" style="fill:none;stroke:#231b3d;stroke-width:1.19028;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="e39" cx="53.200" cy="155.450" rx="2.834" ry="2.834" style="fill:#ffffff;stroke:none"/>
+<path id="p40" d="M 51.896,156.754 L 54.504,154.146 M 51.896,154.146 L 54.504,156.754" style="fill:none;stroke:#231b3d;stroke-width:1.19028;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="e41" cx="48.000" cy="159.090" rx="2.340" ry="3.380" style="fill:#231b3d;stroke:none"/>
+<path id="p42" d="M 45.790,163.900 L 50.210,163.900" style="fill:none;stroke:#231b3d;stroke-width:1.04;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<text id="t43" x="38.000" y="182.614" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="38.000" y="182.614">off</tspan></text>
+<text id="t44" x="38.000" y="191.577" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="38.000" y="191.577">ads load</tspan></text>
+</g>
+<path id="p45" d="M 12.000,122.500 L 64.000,122.500" style="fill:none;stroke:#c55a11;stroke-width:0.4;stroke-linecap:butt;stroke-linejoin:round"/>
+</g>
+<g id="g46" inkscape:label="header every site">
+<rect id="r47" x="89.000" y="5.000" width="420.000" height="12.000" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6;stroke-dasharray:2,1.2"/>
+<text id="t48" x="299.000" y="13.864" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="299.000" y="13.864">every site</tspan></text>
+</g>
+<g id="g49" inkscape:label="panel 1 page">
+<rect id="r50" x="89.000" y="32.000" width="96.000" height="64.000" rx="2" style="fill:#f2f2f2;stroke:#7f7f7f;stroke-width:0.8"/>
+<g id="g51" inkscape:label="badge 1">
+<circle id="c52" cx="126.360" cy="24.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t53" x="126.360" y="26.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="126.360" y="26.089">1</tspan></text>
+</g>
+<text id="t54" x="132.260" y="27.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="132.260" y="27.000">page</tspan></text>
+</g>
+<g id="g55" inkscape:label="panel 2 requests">
+<rect id="r56" x="197.000" y="32.000" width="96.000" height="64.000" rx="2" style="fill:#deebf7;stroke:#2f5597;stroke-width:0.8"/>
+<g id="g57" inkscape:label="badge 2">
+<circle id="c58" cx="224.920" cy="24.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t59" x="224.920" y="26.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="224.920" y="26.089">2</tspan></text>
+</g>
+<text id="t60" x="230.820" y="27.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="230.820" y="27.000">requests</tspan></text>
+</g>
+<g id="g61" inkscape:label="panel 3 313 rules">
+<rect id="r62" x="305.000" y="32.000" width="96.000" height="64.000" rx="2" style="fill:#fbe5d6;stroke:#c55a11;stroke-width:0.8"/>
+<g id="g63" inkscape:label="badge 3">
+<circle id="c64" cx="330.560" cy="24.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t65" x="330.560" y="26.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="330.560" y="26.089">3</tspan></text>
+</g>
+<text id="t66" x="336.460" y="27.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="336.460" y="27.000">313 rules</tspan></text>
+<g id="g67" inkscape:label="koala on">
+<ellipse id="e68" cx="390.860" cy="21.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e69" cx="398.780" cy="21.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e70" cx="394.820" cy="24.980" rx="4.440" ry="4.440" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e71" cx="392.420" cy="23.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e72" cx="392.576" cy="23.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e73" cx="397.220" cy="23.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e74" cx="397.064" cy="23.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e75" cx="394.820" cy="25.580" rx="1.080" ry="1.560" style="fill:#231b3d;stroke:none"/>
+<path id="p76" d="M 393.800,27.800 C 394.208,28.568 395.432,28.568 395.840,27.800" style="fill:none;stroke:#231b3d;stroke-width:0.48;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+</g>
+<g id="g77" inkscape:label="panel 4 clean page">
+<rect id="r78" x="413.000" y="32.000" width="96.000" height="64.000" rx="2" style="fill:#f2f2f2;stroke:#7f7f7f;stroke-width:0.8"/>
+<g id="g79" inkscape:label="badge 4">
+<circle id="c80" cx="436.200" cy="24.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t81" x="436.200" y="26.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="436.200" y="26.089">4</tspan></text>
+</g>
+<text id="t82" x="442.100" y="27.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="442.100" y="27.000">clean page</tspan></text>
+</g>
+<g id="g83" inkscape:label="arrows every site">
+<path id="p84" d="M 185.000,64.000 L 192.600,64.000" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah1)"/>
+<path id="p85" d="M 293.000,64.000 L 300.600,64.000" style="fill:none;stroke:#2f5597;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah2)"/>
+<path id="p86" d="M 401.000,64.000 L 408.600,64.000" style="fill:none;stroke:#c55a11;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah3)"/>
+</g>
+<g id="g87" inkscape:label="header YouTube">
+<rect id="r88" x="89.000" y="108.000" width="420.000" height="12.000" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6;stroke-dasharray:2,1.2"/>
+<text id="t89" x="299.000" y="116.864" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="299.000" y="116.864">YouTube</tspan></text>
+</g>
+<g id="g90" inkscape:label="panel 5 address">
+<rect id="r91" x="89.000" y="135.000" width="96.000" height="64.000" rx="2" style="fill:#fbe5d6;stroke:#c55a11;stroke-width:0.8"/>
+<g id="g92" inkscape:label="badge 5">
+<circle id="c93" cx="119.280" cy="127.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t94" x="119.280" y="129.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="119.280" y="129.089">5</tspan></text>
+</g>
+<text id="t95" x="125.180" y="130.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="125.180" y="130.000">address</tspan></text>
+<g id="g96" inkscape:label="koala on">
+<ellipse id="e97" cx="174.860" cy="124.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e98" cx="182.780" cy="124.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e99" cx="178.820" cy="127.980" rx="4.440" ry="4.440" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e100" cx="176.420" cy="126.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e101" cx="176.576" cy="126.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e102" cx="181.220" cy="126.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e103" cx="181.064" cy="126.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e104" cx="178.820" cy="128.580" rx="1.080" ry="1.560" style="fill:#231b3d;stroke:none"/>
+<path id="p105" d="M 177.800,130.800 C 178.208,131.568 179.432,131.568 179.840,130.800" style="fill:none;stroke:#231b3d;stroke-width:0.48;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+</g>
+<g id="g106" inkscape:label="panel 6 answer">
+<rect id="r107" x="197.000" y="135.000" width="96.000" height="64.000" rx="2" style="fill:#f2f2f2;stroke:#7f7f7f;stroke-width:0.8"/>
+<g id="g108" inkscape:label="badge 6">
+<circle id="c109" cx="229.640" cy="127.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t110" x="229.640" y="129.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="229.640" y="129.089">6</tspan></text>
+</g>
+<text id="t111" x="235.540" y="130.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="235.540" y="130.000">answer</tspan></text>
+</g>
+<g id="g112" inkscape:label="panel 7 last check">
+<rect id="r113" x="305.000" y="135.000" width="96.000" height="64.000" rx="2" style="fill:#fbe5d6;stroke:#c55a11;stroke-width:0.8"/>
+<g id="g114" inkscape:label="badge 7">
+<circle id="c115" cx="328.200" cy="127.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t116" x="328.200" y="129.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="328.200" y="129.089">7</tspan></text>
+</g>
+<text id="t117" x="334.100" y="130.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="334.100" y="130.000">last check</tspan></text>
+<g id="g118" inkscape:label="koala on">
+<ellipse id="e119" cx="390.860" cy="124.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e120" cx="398.780" cy="124.980" rx="2.220" ry="2.220" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e121" cx="394.820" cy="127.980" rx="4.440" ry="4.440" style="fill:#a9b2c9;stroke:none"/>
+<ellipse id="e122" cx="392.420" cy="126.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e123" cx="392.576" cy="126.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e124" cx="397.220" cy="126.900" rx="1.308" ry="1.308" style="fill:#ffffff;stroke:none"/>
+<ellipse id="e125" cx="397.064" cy="126.948" rx="0.811" ry="0.811" style="fill:#231b3d;stroke:none"/>
+<ellipse id="e126" cx="394.820" cy="128.580" rx="1.080" ry="1.560" style="fill:#231b3d;stroke:none"/>
+<path id="p127" d="M 393.800,130.800 C 394.208,131.568 395.432,131.568 395.840,130.800" style="fill:none;stroke:#231b3d;stroke-width:0.48;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+</g>
+<g id="g128" inkscape:label="panel 8 player">
+<rect id="r129" x="413.000" y="135.000" width="96.000" height="64.000" rx="2" style="fill:#f2f2f2;stroke:#7f7f7f;stroke-width:0.8"/>
+<g id="g130" inkscape:label="badge 8">
+<circle id="c131" cx="445.640" cy="127.120" r="3.500" style="fill:#000000;stroke:none"/>
+<text id="t132" x="445.640" y="129.089" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:5.5px;font-weight:bold;font-style:normal;fill:#ffffff;text-anchor:middle;text-align:center"><tspan x="445.640" y="129.089">8</tspan></text>
+</g>
+<text id="t133" x="451.540" y="130.000" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:8px;font-weight:bold;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="451.540" y="130.000">player</tspan></text>
+</g>
+<g id="g134" inkscape:label="arrows YouTube">
+<path id="p135" d="M 185.000,167.000 L 192.600,167.000" style="fill:none;stroke:#c55a11;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah3)"/>
+<path id="p136" d="M 293.000,167.000 L 300.600,167.000" style="fill:none;stroke:#7f7f7f;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah1)"/>
+<path id="p137" d="M 401.000,167.000 L 408.600,167.000" style="fill:none;stroke:#c55a11;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ah3)"/>
+</g>
+<g id="g138" inkscape:label="content 1 page with ads">
+<rect id="r139" x="107.000" y="38.000" width="60.000" height="40.000" rx="1.5" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<path id="p140" d="M 107.000,44.000 L 167.000,44.000" style="fill:none;stroke:#7f7f7f;stroke-width:0.4;stroke-linecap:butt;stroke-linejoin:round"/>
+<circle id="c141" cx="110.500" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<circle id="c142" cx="113.700" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<circle id="c143" cx="116.900" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r144" x="111.000" y="47.000" width="52.000" height="8.000" style="fill:#f4cccc;stroke:#c00000;stroke-width:0.4"/>
+<text id="t145" x="137.000" y="53.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:bold;font-style:normal;fill:#7f0000;text-anchor:middle;text-align:center"><tspan x="137.000" y="53.327">ad</tspan></text>
+<rect id="r146" x="111.000" y="58.500" width="15.000" height="9.000" style="fill:#d9d9d9;stroke:none"/>
+<path id="p147" d="M 112.35,66.15 L 116.4,61.65 L 119.25,64.35 L 121.2,62.64 L 124.65,66.15 Z" style="fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-linejoin:round"/>
+<rect id="r148" x="129.000" y="59.000" width="13.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r149" x="129.000" y="62.000" width="13.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r150" x="129.000" y="65.000" width="8.450" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r151" x="111.000" y="71.000" width="31.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r152" x="111.000" y="74.000" width="31.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r153" x="146.000" y="58.500" width="17.000" height="16.500" style="fill:#f4cccc;stroke:#c00000;stroke-width:0.4"/>
+<text id="t154" x="154.500" y="69.077" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:bold;font-style:normal;fill:#7f0000;text-anchor:middle;text-align:center"><tspan x="154.500" y="69.077">ad</tspan></text>
+<text id="t155" x="137.000" y="89.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="137.000" y="89.827">wants its ads</tspan></text>
+</g>
+<g id="g156" inkscape:label="content 2 requests">
+<rect id="r157" x="202.000" y="38.000" width="86.000" height="11.400" rx="0.8" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.4"/>
+<text id="t158" x="205.000" y="46.027" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="205.000" y="46.027">story.html</tspan></text>
+<rect id="r159" x="202.000" y="52.300" width="86.000" height="11.400" rx="0.8" style="fill:#f4cccc;stroke:#c00000;stroke-width:0.4"/>
+<text id="t160" x="205.000" y="60.327" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#7f0000;text-anchor:start;text-align:start"><tspan x="205.000" y="60.327">doubleclick.net</tspan></text>
+<rect id="r161" x="202.000" y="66.600" width="86.000" height="11.400" rx="0.8" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.4"/>
+<text id="t162" x="205.000" y="74.627" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="205.000" y="74.627">photo.jpg</tspan></text>
+<text id="t163" x="245.000" y="89.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#1f3864;text-anchor:middle;text-align:center"><tspan x="245.000" y="89.827">Safari, before loading</tspan></text>
+</g>
+<g id="g164" inkscape:label="content 3 rules">
+<rect id="r165" x="310.000" y="38.000" width="86.000" height="11.400" rx="0.8" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.4"/>
+<text id="t166" x="313.000" y="46.027" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="313.000" y="46.027">story.html</tspan></text>
+<path id="p167" d="M 388.900,43.700 l 1.400,1.500 l 2.800,-3.400" style="fill:none;stroke:#548235;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="r168" x="310.000" y="52.300" width="86.000" height="11.400" rx="0.8" style="fill:#f4cccc;stroke:#c00000;stroke-width:0.4"/>
+<text id="t169" x="313.000" y="60.327" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#7f0000;text-anchor:start;text-align:start"><tspan x="313.000" y="60.327">doubleclick.net</tspan></text>
+<path id="p170" d="M 389.500,56.400 l 3.000,3.000 M 392.500,56.400 l -3.000,3.000" style="fill:none;stroke:#c00000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="r171" x="310.000" y="66.600" width="86.000" height="11.400" rx="0.8" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.4"/>
+<text id="t172" x="313.000" y="74.627" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="313.000" y="74.627">photo.jpg</tspan></text>
+<path id="p173" d="M 388.900,72.300 l 1.400,1.500 l 2.800,-3.400" style="fill:none;stroke:#548235;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="t174" x="353.000" y="89.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="353.000" y="89.827">applied by Safari</tspan></text>
+</g>
+<g id="g175" inkscape:label="content 4 page without ads">
+<rect id="r176" x="431.000" y="38.000" width="60.000" height="40.000" rx="1.5" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<path id="p177" d="M 431.000,44.000 L 491.000,44.000" style="fill:none;stroke:#7f7f7f;stroke-width:0.4;stroke-linecap:butt;stroke-linejoin:round"/>
+<circle id="c178" cx="434.500" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<circle id="c179" cx="437.700" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<circle id="c180" cx="440.900" cy="41.000" r="0.900" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r181" x="435.000" y="47.000" width="22.000" height="13.000" style="fill:#d9d9d9;stroke:none"/>
+<path id="p182" d="M 436.98,58.05 L 442.92,51.55 L 447.1,55.45 L 449.96,52.980000000000004 L 455.02,58.05 Z" style="fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-linejoin:round"/>
+<rect id="r183" x="461.000" y="47.500" width="26.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r184" x="461.000" y="50.500" width="26.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r185" x="461.000" y="53.500" width="16.900" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r186" x="461.000" y="56.500" width="26.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r187" x="461.000" y="59.500" width="26.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r188" x="435.000" y="64.000" width="52.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r189" x="435.000" y="67.000" width="52.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r190" x="435.000" y="70.000" width="33.800" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<rect id="r191" x="435.000" y="73.000" width="52.000" height="1.000" style="fill:#a6a6a6;stroke:none"/>
+<text id="t192" x="461.000" y="89.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="461.000" y="89.827">ads never load</tspan></text>
+</g>
+<g id="g193" inkscape:label="content 5 address">
+<rect id="r194" x="94.000" y="141.000" width="86.000" height="40.000" rx="1.5" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<rect id="r195" x="98.000" y="145.000" width="78.000" height="12.000" rx="6" style="fill:#e6e6e6;stroke:none"/>
+<text id="t196" x="137.000" y="153.327" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:middle;text-align:center"><tspan x="137.000" y="153.327">youtube.com/watch</tspan></text>
+<rect id="r197" x="98.000" y="163.000" width="78.000" height="13.000" rx="1" style="fill:#f8cbad;stroke:#c55a11;stroke-width:0.6"/>
+<text id="t198" x="137.000" y="171.827" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:bold;font-style:normal;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="137.000" y="171.827">+ pp=eAFgAQ==</tspan></text>
+<text id="t199" x="137.000" y="192.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="137.000" y="192.827">asks for no ads</tspan></text>
+</g>
+<g id="g200" inkscape:label="content 6 answer">
+<path id="p201" d="M 202.000,141.000 H 281.000 L 288.000,148.000 V 181.000 H 202.000 Z" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6;stroke-linecap:butt;stroke-linejoin:round"/>
+<path id="p202" d="M 281.000,141.000 V 148.000 H 288.000" style="fill:none;stroke:#7f7f7f;stroke-width:0.6;stroke-linecap:butt;stroke-linejoin:round"/>
+<text id="t203" x="208.000" y="151.827" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="208.000" y="151.827">video: {…}</tspan></text>
+<text id="t204" x="208.000" y="163.327" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="208.000" y="163.327">captions: {…}</tspan></text>
+<text id="t205" x="208.000" y="174.827" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:bold;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="208.000" y="174.827">ads: none</tspan></text>
+<text id="t206" x="245.000" y="192.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="245.000" y="192.827">from YouTube</tspan></text>
+</g>
+<g id="g207" inkscape:label="content 7 script">
+<rect id="r208" x="310.000" y="141.000" width="86.000" height="11.400" rx="0.8" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.4"/>
+<text id="t209" x="313.000" y="149.027" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#404040;text-anchor:start;text-align:start"><tspan x="313.000" y="149.027">video</tspan></text>
+<path id="p210" d="M 388.900,146.700 l 1.400,1.500 l 2.800,-3.400" style="fill:none;stroke:#548235;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="r211" x="310.000" y="155.300" width="86.000" height="11.400" rx="0.8" style="fill:none;stroke:#c00000;stroke-width:0.4;stroke-dasharray:2,1.3"/>
+<text id="t212" x="313.000" y="163.327" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#7f0000;text-anchor:start;text-align:start"><tspan x="313.000" y="163.327">adSlots</tspan></text>
+<path id="p213" d="M 389.500,159.400 l 3.000,3.000 M 392.500,159.400 l -3.000,3.000" style="fill:none;stroke:#c00000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="r214" x="310.000" y="169.600" width="86.000" height="11.400" rx="0.8" style="fill:none;stroke:#c00000;stroke-width:0.4;stroke-dasharray:2,1.3"/>
+<text id="t215" x="313.000" y="177.627" xml:space="preserve" style="font-family:'Source Code Pro', Menlo, monospace;font-size:6.5px;font-weight:normal;font-style:normal;fill:#7f0000;text-anchor:start;text-align:start"><tspan x="313.000" y="177.627">adPlacements</tspan></text>
+<path id="p216" d="M 389.500,173.700 l 3.000,3.000 M 392.500,173.700 l -3.000,3.000" style="fill:none;stroke:#c00000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="t217" x="353.000" y="192.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#843c0c;text-anchor:middle;text-align:center"><tspan x="353.000" y="192.827">if any slip in</tspan></text>
+</g>
+<g id="g218" inkscape:label="content 8 player">
+<rect id="r219" x="431.000" y="141.000" width="60.000" height="40.000" rx="1.5" style="fill:#ffffff;stroke:#7f7f7f;stroke-width:0.6"/>
+<rect id="r220" x="435.000" y="145.000" width="52.000" height="25.000" style="fill:#d9d9d9;stroke:none"/>
+<path id="p221" d="M 457.0,151.5 V 163.5 L 468.0,157.5 Z" style="fill:#404040;stroke:none;stroke-linecap:butt;stroke-linejoin:round"/>
+<rect id="r222" x="435.000" y="174.700" width="52.000" height="1.600" style="fill:#d9d9d9;stroke:none"/>
+<rect id="r223" x="435.000" y="174.700" width="12.000" height="1.600" style="fill:#404040;stroke:none"/>
+<circle id="c224" cx="447.000" cy="175.500" r="2.000" style="fill:#404040;stroke:none"/>
+<text id="t225" x="461.000" y="192.827" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:italic;fill:#404040;text-anchor:middle;text-align:center"><tspan x="461.000" y="192.827">starts right away</tspan></text>
+</g>
+<g id="g226" inkscape:label="legend">
+<rect id="r227" x="261.615" y="206.000" width="9.000" height="6.000" rx="1" style="fill:#fbe5d6;stroke:#c55a11;stroke-width:0.6"/>
+<text id="t228" x="273.615" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="273.615" y="211.327">Ad Blocker</tspan></text>
+<rect id="r229" x="319.144" y="206.000" width="9.000" height="6.000" rx="1" style="fill:#deebf7;stroke:#2f5597;stroke-width:0.6"/>
+<text id="t230" x="331.144" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="331.144" y="211.327">Safari</tspan></text>
+<rect id="r231" x="361.391" y="206.000" width="9.000" height="6.000" rx="1" style="fill:#f2f2f2;stroke:#7f7f7f;stroke-width:0.6"/>
+<text id="t232" x="373.391" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="373.391" y="211.327">website</tspan></text>
+<rect id="r233" x="409.141" y="206.000" width="9.000" height="6.000" rx="1" style="fill:#f4cccc;stroke:#c00000;stroke-width:0.6"/>
+<text id="t234" x="421.141" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="421.141" y="211.327">ad</tspan></text>
+</g>
+<g id="g235" inkscape:label="legend marks">
+<path id="p236" d="M 441.666,209.000 l 1.400,1.500 l 2.800,-3.400" style="fill:none;stroke:#548235;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="t237" x="449.666" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="449.666" y="211.327">loads</tspan></text>
+<path id="p238" d="M 478.539,207.400 l 3.000,3.000 M 481.539,207.400 l -3.000,3.000" style="fill:none;stroke:#c00000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="t239" x="486.539" y="211.327" xml:space="preserve" style="font-family:Arial, Helvetica, sans-serif;font-size:6.5px;font-weight:normal;font-style:normal;fill:#262626;text-anchor:start;text-align:start"><tspan x="486.539" y="211.327">stopped</tspan></text>
+</g>
+</g>
+</svg>
