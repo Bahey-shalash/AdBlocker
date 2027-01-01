@@ -1,0 +1,3 @@
+build-info/
+*.xcodeproj/
+.DS_Store

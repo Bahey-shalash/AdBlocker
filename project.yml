@@ -1,0 +1,34 @@
+name: AdBlocker
+options: { deploymentTarget: { macOS: "15.0" }, createIntermediateGroups: true }
+settings:
+  base:
+    SWIFT_VERSION: "5.0" # Swift 6 adds thread checks that trap on Safari's replies
+    MARKETING_VERSION: "1.3"
+    CURRENT_PROJECT_VERSION: "4"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "Apple Development"
+    ENABLE_HARDENED_RUNTIME: YES
+    SWIFT_OPTIMIZATION_LEVEL: "-Osize"
+targets:
+  AdBlocker:
+    type: application
+    platform: macOS
+    sources: [App]
+    dependencies: [{ target: Sites }, { target: YouTube }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.adblocker, PRODUCT_NAME: Ad Blocker } }
+    info: { path: build-info/App.plist, properties: { CFBundleIconFile: AppIcon, CFBundleShortVersionString: $(MARKETING_VERSION), LSApplicationCategoryType: public.app-category.utilities } }
+    entitlements: { path: build-info/App.entitlements, properties: { com.apple.security.app-sandbox: true } }
+  Sites:
+    type: app-extension
+    platform: macOS
+    sources: [Blocker, Shared.swift]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.adblocker.sites, PRODUCT_NAME: Ad Blocker Sites, OTHER_LDFLAGS: "-framework Cocoa" } }
+    info: { path: build-info/Sites.plist, properties: { CFBundleDisplayName: Ad Blocker, CFBundleShortVersionString: $(MARKETING_VERSION), AppGroup: $(DEVELOPMENT_TEAM).local.adblocker, NSHumanReadableDescription: "Blocks ads and trackers on all sites. Cannot read pages.", NSExtension: { NSExtensionPointIdentifier: com.apple.Safari.content-blocker, NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ContentBlocker } } }
+    entitlements: { path: build-info/Extensions.entitlements, properties: &shared { com.apple.security.app-sandbox: true, com.apple.security.application-groups: [$(DEVELOPMENT_TEAM).local.adblocker] } }
+  YouTube:
+    type: app-extension
+    platform: macOS
+    sources: [Shared.swift, YouTube/Handler.swift, { path: YouTube/Resources, buildPhase: resources }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.adblocker.youtube, PRODUCT_NAME: Ad Blocker YouTube } }
+    info: { path: build-info/YouTube.plist, properties: { CFBundleDisplayName: Ad Blocker for YouTube, CFBundleShortVersionString: $(MARKETING_VERSION), AppGroup: $(DEVELOPMENT_TEAM).local.adblocker, NSExtension: { NSExtensionPointIdentifier: com.apple.Safari.web-extension, NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).Handler } } }
+    entitlements: { path: build-info/Extensions.entitlements, properties: *shared }
