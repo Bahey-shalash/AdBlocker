@@ -49,11 +49,14 @@ The app takes up less than 1 MB on disk. Leaving the all-sites part off saves no
 
 For comparison, [wBlock's published table](https://github.com/0xCUB3/wBlock/blob/main/Adblock_Comparison.md) lists about 40 MB for wBlock, 50 MB for Wipr 2, 100 MB for AdGuard Mini and 120 MB for uBlock Origin Lite. Those numbers were not measured here and may have been measured differently.
 
-## Turn it on
+## Install
 
-1. Open Ad Blocker and click **Open Safari Settings**.
-2. Under Extensions, turn on **Ad Blocker** and **Ad Blocker for YouTube**.
-3. For Ad Blocker for YouTube, choose **Always Allow** on youtube.com.
+Needs macOS 15 or later, on Apple silicon or Intel.
+
+1. Download the `.dmg` from [Releases](https://github.com/Bahey-shalash/AdBlocker/releases/latest), open it, and drag **Ad Blocker** to **Applications**. If you are updating, quit Safari first.
+2. Open Ad Blocker. The first time, macOS says it can't check the app, because it isn't notarized by Apple. Close that message, go to **System Settings > Privacy & Security**, and click **Open Anyway**.
+3. In Ad Blocker, click **Open Safari Settings**. Under Extensions, turn on **Ad Blocker** and **Ad Blocker for YouTube**.
+4. For Ad Blocker for YouTube, choose **Always Allow** on youtube.com.
 
 ## Build it
 
@@ -63,7 +66,7 @@ This needs Xcode, xcodegen and an Apple Development certificate. Build into a fo
 ./build.sh /tmp/adblocker-build
 ```
 
-Quit Safari, copy the printed `Ad Blocker.app` to `/Applications`, and open it once. Replacing the app while Safari is open damages Safari's saved state for the extension until the next restart.
+It prints where the app and its `.dmg` are. Quit Safari, copy `Ad Blocker.app` to `/Applications`, and open it once. Replacing the app while Safari is open damages Safari's saved state for the extension until the next restart.
 
 To check that Safari accepts the rules, run this. It prints `Rules for all sites: loaded`.
 
